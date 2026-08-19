@@ -7,7 +7,7 @@
 对你的聊天 AI 说：
 
 ```text
-到 GitHub 搜索 skillcopy 的 103 技能，读取它的 SKILL.md，然后帮我用这张照片做海报：
+读取 github skillcopy 103 的 SKILL.md（github.com/skillcopy/skill103-zhaopian-haibao），然后帮我用这张照片做海报：
 [上传你的照片 + 要求]
 ```
 
